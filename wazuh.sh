@@ -232,16 +232,8 @@ cat <<EOF > /var/ossec/etc/ossec.conf
   </syscheck>
 
   <global>
-    <white_list>127.0.0.1</white_list>
-    <white_list>^localhost.localdomain$</white_list>
-    <white_list>192.168.0.1</white_list>
   </global>
 
-  <command>
-    <name>disable-account</name>
-    <executable>disable-account</executable>
-    <timeout_allowed>yes</timeout_allowed>
-  </command>
 
   <command>
     <name>restart-wazuh</name>
