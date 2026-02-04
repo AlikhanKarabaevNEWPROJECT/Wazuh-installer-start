@@ -426,7 +426,7 @@ EOF
 systemctl enable --now wazuh-dashboard
 
 
-echo "[+] Кастомная интеграция Telegram добавлена: $INTEGRATION_FILE"
+
 
 
 echo -e "\n[✓] Установка Wazuh завершена успешно. Открой: https://$IP/"
