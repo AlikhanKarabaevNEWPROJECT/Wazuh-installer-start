@@ -144,12 +144,7 @@ cat <<EOF > /var/ossec/etc/ossec.conf
     <queue_size>131072</queue_size>
   </remote>
 
-  <integration>
-        <name>custom-telegram</name>
-        <level>0</level>
-        <hook_url>https://api.telegram.org/bot YOUR API KEY/sendMessage</hook_url>
-        <alert_format>json</alert_format>
-  </integration>
+
 
   <rootcheck>
     <disabled>no</disabled>
